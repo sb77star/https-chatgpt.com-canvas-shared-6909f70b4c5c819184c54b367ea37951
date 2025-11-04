@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Les Gardiens du Temple — Récits de vie filmés et audio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bleu-nuit:#0d1b2a;
+      --ocre:#d99157;
+      --terracotta:#e07b5e;
+      --sable:#f8f6f2;
+      --bleu-doux:#6fa8dc;
+      --rose-doux:#f2b5d4;
+      --gris:#444;
+      --accent:#f2cc8f;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Inter',sans-serif;background:linear-gradient(180deg,#f8f6f2 0%,#fff7e6 100%);color:var(--gris);line-height:1.6;}
+    .wrap{max-width:1100px;margin:auto;padding:40px 20px;}
+
+    header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:40px}
+    .logo{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;color:var(--bleu-nuit)}
+    nav a{text-decoration:none;color:var(--bleu-nuit);font-weight:500;margin-left:20px;transition:.3s}
+    nav a:hover{color:var(--terracotta)}
+
+    .hero{background:linear-gradient(135deg,var(--ocre) 0%,var(--terracotta) 50%,var(--bleu-doux) 100%);padding:60px 30px;border-radius:24px;text-align:center;box-shadow:0 10px 25px rgba(0,0,0,0.15);color:white}
+    .hero h1{font-family:'Playfair Display',serif;font-size:38px;margin-bottom:14px}
+    .hero p{max-width:700px;margin:0 auto;font-size:18px;line-height:1.7}
+
+    section{margin-top:60px}
+    h2{font-family:'Playfair Display',serif;font-size:26px;color:var(--bleu-nuit);margin-bottom:16px;text-align:center}
+    .card{background:white;border-radius:16px;padding:28px;box-shadow:0 6px 18px rgba(0,0,0,0.1)}
+    .muted{color:#555;}
+
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:20px}
+    .package{background:linear-gradient(135deg,var(--sable) 0%,var(--accent) 100%);border-radius:12px;padding:22px;box-shadow:0 4px 12px rgba(0,0,0,0.05)}
+    .package h3{font-family:'Playfair Display',serif;color:var(--bleu-nuit);margin-bottom:8px}
+    .price{font-weight:700;color:var(--terracotta);margin-top:8px}
+
+    .process{display:flex;flex-direction:column;gap:16px;margin-top:20px}
+    .step{display:flex;gap:14px;align-items:flex-start}
+    .num{width:36px;height:36px;border-radius:50%;background:var(--ocre);color:white;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:'Playfair Display',serif;}
+
+    footer{margin-top:80px;text-align:center;color:#666;font-size:14px;}
+    .highlight{color:var(--rose-doux);font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Les Gardiens du Temple</div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#forfaits">Tarifs</a>
+        <a href="#processus">Déroulement</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Chaque voix traverse le temps</h1>
+      <p>Les Gardiens du Temple proposent d’enregistrer la mémoire d’une vie sous forme d’entretien audio ou vidéo. Un témoignage sincère et intime, pour transmettre votre parcours, vos souvenirs et vos valeurs aux générations futures.<br>Ce service peut également intervenir comme <span class="highlight">animation à domicile</span> et les <span class="highlight">paiements en CESU sont acceptés</span>.</p>
+    </section>
+
+    <section id="services">
+      <h2>Nos services</h2>
+      <div class="card">
+        <p class="muted">Nous recueillons la parole, les émotions, les souvenirs et les photographies pour créer un récit vivant et fidèle. L’entretien peut se dérouler à domicile, dans le calme et le respect du rythme de chacun.</p>
+        <div class="services">
+          <div class="package">
+            <h3>Interview audio</h3>
+            <p class="muted">Une série d’entretiens enregistrés et montés avec soin. La voix, les silences et les respirations deviennent mémoire.</p>
+            <p class="price">190 € — montage audio (6 séances d’1h)</p>
+          </div>
+          <div class="package">
+            <h3>Film souvenir</h3>
+            <p class="muted">Création vidéo mêlant entretien filmé, photos et musique. Un document sobre et touchant qui restitue la présence et le regard.</p>
+            <p class="price">260 € — montage vidéo et photo (8 séances d’1h)</p>
+          </div>
+          <div class="package">
+            <h3>Souvenirs d’animaux</h3>
+            <p class="muted">Petit film souvenir (2h d’entretien et montage) pour honorer la mémoire d’un compagnon animal.</p>
+            <p class="price">65 € — film souvenir animal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="forfaits">
+      <h2>Forfaits</h2>
+      <div class="card">
+        <p class="muted">Les forfaits incluent déplacements, entretiens et montage final. Livraison sur deux clés USB avec éventuelles scènes off. Service possible à domicile ou sur lieu de vie. Paiements en <span class="highlight">CESU acceptés</span>.</p>
+      </div>
+    </section>
+
+    <section id="processus">
+      <h2>Déroulement</h2>
+      <div class="card">
+        <div class="process">
+          <div class="step"><div class="num">1</div><div><strong>Premier contact</strong><div class="muted">Échange sur le projet, souvenirs, musiques et photos à inclure.</div></div></div>
+          <div class="step"><div class="num">2</div><div><strong>Les entretiens</strong><div class="muted">6 à 8 séances, enregistrées dans un cadre familier et détendu.</div></div></div>
+          <div class="step"><div class="num">3</div><div><strong>Montage</strong><div class="muted">Sélection, ajustement, mise en musique ou en image selon la formule.</div></div></div>
+          <div class="step"><div class="num">4</div><div><strong>Remise du récit</strong><div class="muted">Livraison du montage final sur clé USB. Le souvenir devient un patrimoine à partager.</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p class="muted">Pour plus d’informations ou pour convenir d’un premier rendez-vous :</p>
+        <p style="text-align:center;margin-top:10px;font-weight:500;color:var(--bleu-nuit)">📞 06 29 38 31 94<br>✉️ bedussisarah@hotmail.com</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Les Gardiens du Temple — Récits de vie filmés et audio.<br>Préserver la mémoire, transmettre la vie.</p>
+    </footer>
+  </div>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
